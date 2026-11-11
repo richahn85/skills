@@ -40,8 +40,7 @@
         "./skills/web-artifacts-builder",
         "./skills/webapp-testing"
       ]
-    }
-    ,
+    },
     {
       "name": "claude-api",
       "description": "Claude API and SDK documentation skill for building LLM-powered applications",
@@ -67,6 +66,15 @@
       "strict": false,
       "skills": [
         "./skills/discernment-nudge"
+      ]
+    },
+    {
+      "name": "richard-thinking-skills",
+      "description": "안영찬 교수의 사고 스킬 — 결합 프롬프트(Prompt Chain) 기반 분석·의사결정",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/combined-prompt"
       ]
     }
   ]
