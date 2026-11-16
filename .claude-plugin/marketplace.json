@@ -74,7 +74,8 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/combined-prompt"
+        "./skills/combined-prompt",
+        "./skills/strategy2027"
       ]
     }
   ]
