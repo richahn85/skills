@@ -77,6 +77,21 @@
         "./skills/combined-prompt",
         "./skills/strategy2027"
       ]
+    },
+    {
+      "name": "obsidian-skills",
+      "description": "Obsidian 공식 스킬 — Markdown, Bases, JSON Canvas, CLI, Headless, Defuddle, Knap (원본: obsidianmd/obsidian-skills, MIT)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/defuddle",
+        "./skills/json-canvas",
+        "./skills/knap",
+        "./skills/obsidian-bases",
+        "./skills/obsidian-cli",
+        "./skills/obsidian-headless",
+        "./skills/obsidian-markdown"
+      ]
     }
   ]
 }
